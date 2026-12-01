@@ -22,7 +22,7 @@
   "dependencies": {
     "@google/genai": "1.13.0",
     "@lvce-editor/ripgrep": "^1.6.0",
-    "@modelcontextprotocol/sdk": "^1.11.0",
+    "@modelcontextprotocol/sdk": "^1.32.2",
     "@opentelemetry/api": "^1.9.0",
     "@opentelemetry/exporter-logs-otlp-grpc": "^0.203.0",
     "@opentelemetry/exporter-logs-otlp-http": "^0.203.0",
@@ -31,7 +31,7 @@
     "@opentelemetry/exporter-trace-otlp-grpc": "^0.203.0",
     "@opentelemetry/exporter-trace-otlp-http": "^0.203.0",
     "@opentelemetry/instrumentation-http": "^0.203.0",
-    "@opentelemetry/sdk-node": "^0.203.0",
+    "@opentelemetry/sdk-node": "^0.301.2",
     "@types/glob": "^8.1.0",
     "@types/html-to-text": "^9.0.4",
     "@xterm/headless": "5.5.0",
@@ -52,12 +52,12 @@
     "marked": "^15.0.12",
     "mnemonist": "^0.40.3",
     "open": "^10.1.2",
-    "picomatch": "^4.0.1",
-    "shell-quote": "^1.8.3",
+    "picomatch": "^4.0.7",
+    "shell-quote": "^1.12.0",
     "simple-git": "^4.0.2",
     "strip-ansi": "^7.1.0",
-    "undici": "^8.11.2",
-    "ws": "^8.18.0"
+    "undici": "^8.14.0",
+    "ws": "^8.23.1"
   },
   "optionalDependencies": {
     "@lydell/node-pty": "1.1.0",
@@ -74,7 +74,7 @@
     "@types/dotenv": "^6.1.1",
     "@types/fast-levenshtein": "^0.0.4",
     "@types/minimatch": "^5.1.2",
-    "@types/picomatch": "^4.0.1",
+    "@types/picomatch": "^4.0.3",
     "@types/ws": "^8.5.10",
     "typescript": "^5.3.3",
     "vitest": "^5.0.3"
